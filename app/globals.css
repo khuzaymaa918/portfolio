@@ -1,3 +1,26 @@
+html, body {
+  background-color: black;
+  color: white;
+}
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+::selection {
+  background: white;
+  color: black;
+}
+
+body {
+  cursor: none;
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.035;
+  background: url("https://grainy-gradients.vercel.app/noise.svg");
+}
